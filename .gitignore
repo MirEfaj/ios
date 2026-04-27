@@ -1,0 +1,95 @@
+# =========================
+
+# FLUTTER - PRODUCTION READY .gitignore
+
+# =========================
+
+# ---- General ----
+
+*.log
+*.tmp
+*.swp
+*.swo
+*.class
+.DS_Store
+Thumbs.db
+
+# ---- IDEs ----
+
+.idea/
+*.iml
+*.ipr
+*.iws
+
+.vscode/
+
+# ---- Flutter / Dart ----
+
+.dart_tool/
+.packages
+.pub/
+.pub-cache/
+.flutter-plugins
+.flutter-plugins-dependencies
+.build/
+coverage/
+
+# ---- Build outputs ----
+
+build/
+**/build/
+
+# ---- Android ----
+
+android/.gradle/
+android/app/debug/
+android/app/profile/
+android/app/release/
+android/local.properties
+
+# ---- iOS ----
+
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/.last_build_id
+ios/Podfile.lock
+
+# ---- macOS ----
+
+macos/Pods/
+macos/.symlinks/
+macos/Flutter/Flutter.framework
+
+# ---- Web ----
+
+build/web/
+
+# ---- Windows ----
+
+windows/flutter/ephemeral/
+
+# ---- Linux ----
+
+linux/flutter/ephemeral/
+
+# ---- Firebase / Secrets ----
+
+*.env
+*.env.*
+google-services.json
+GoogleService-Info.plist
+key.properties
+
+# ---- Misc ----
+
+*.lock
+*.bak
+*.orig
+
+# ---- Optional (uncomment if needed) ----
+
+# assets/
+
+# screenshots/
